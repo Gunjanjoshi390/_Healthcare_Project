@@ -1,0 +1,102 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+    background: #efc4c4ff;
+    min-height: 100vh;
+    color: #333;
+}
+
+/* =========================
+   CONTAINER (Login / Register / Forms)
+========================= */
+.container {
+    width: 420px;
+   background: #ffffff; 
+
+    margin: 70px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   HEADINGS
+========================= */
+h2 {
+    text-align: center;
+    color: #0d6efd;;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   FORM ELEMENTS
+========================= */
+label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px 12px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 2px rgba(45,143,138,0.2);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #0d6efd;;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #0d6efd,#3124de);
+    transform: translateY(-1px);
+}
+
+/* =========================
+   LINKS
+========================= */
+a {
+    color: #0d6efd;;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
